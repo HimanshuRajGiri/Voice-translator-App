@@ -1,0 +1,7 @@
+streamlit
+whisper
+sounddevice
+numpy
+wavio
+reportlab
+torch
